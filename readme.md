@@ -5,7 +5,6 @@
 ![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-yellow)
 ![TensorFlow](https://img.shields.io/badge/DL-TensorFlow-orange)
 ![Tableau](https://img.shields.io/badge/Visualization-Tableau-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -224,10 +223,4 @@ pip install -r requirements.txt
 **Author:** Yashkumar Prajapati  
 **LinkedIn:** https://www.linkedin.com/in/yash-rajubhai-prajapati
 
----
-
-## 🏁 License
-
-This project is released under the **MIT License**.  
-You are free to use, modify, and distribute the code with appropriate attribution.
 
